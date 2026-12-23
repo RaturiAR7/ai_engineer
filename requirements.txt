@@ -1,0 +1,8 @@
+langchain
+langchain-groq
+langgraph
+langsmith
+python-dotenv
+langchain-mcp-adapters
+fastmcp
+mcp

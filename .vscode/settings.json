@@ -1,0 +1,16 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\AnshulRaturi\\AppData\\Local\\venvs\\ai-engineer\\Scripts\\python.exe",
+    "terminal.integrated.env.windows": {
+        "UV_PROJECT_ENVIRONMENT": "C:\\Users\\AnshulRaturi\\AppData\\Local\\venvs\\ai-engineer",
+        "UV_LINK_MODE": "copy"
+    },
+    "chat.agentSkillsLocations": {
+        ".agents/skills": true,
+        ".github/skills": true,
+        ".claude/skills": true,
+        "~/.agents/skills": true,
+        "~/.copilot/skills": true,
+        "~/.claude/skills": true,
+        "~/.vscode/extensions/synapsevscode.synapse-1.28.0/copilot/skills": true
+    }
+}

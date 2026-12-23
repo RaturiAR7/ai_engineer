@@ -1,0 +1,32 @@
+[project]
+name = "ai-engineer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Anshul Raturi", email = "anshulraturi007@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastmcp>=2.0.0,<3.0.0",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.5.4",
+    "langchain-groq>=1.2.1",
+    "langchain-mcp-adapters>=0.3.1",
+    "langchain-openai>=1.8.7",
+    "langchain-tavily>=0.2.18",
+    "langgraph>=1.2.0",
+    "langsmith>=0.16.0",
+    "mcp>=1.24.0,<2.0.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+ai-engineer = "ai_engineer:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
